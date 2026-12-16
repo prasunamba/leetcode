@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 // func main() {
 // 	nums := make([]int, 5, 5)
@@ -44,27 +46,9 @@ import "fmt"
 	age  int
 } */
 
-func nthUglyNumber(n int, a int, b int, c int) int {
-	prod := a * b * c
-	count := 0
-	for i := 2; i <= prod; i++ {
+/* func main() {
 
-		if i%a == 0 || i%b == 0 || i%c == 0 {
-			count++
-			fmt.Print(" ", i)
-		}
-		if count == n {
-			return i
-		}
-
-	}
-	return 0
-
-}
-
-func main() {
-
-	/* newmap := make(map[int]int)
+	 newmap := make(map[int]int)
 	newmap[1] = 11
 
 	nmap := map[string]int{
@@ -90,5 +74,9 @@ func main() {
 
 	var ii interface{} = "hello"
 	s := ii.(string) // assert type
-	fmt.Println(s) */
+	fmt.Println(s)
+} */
+
+func main() {
+	fmt.Println("fe")
 }
